@@ -117,11 +117,60 @@
 #     username=input("enter username : ") 
 # print(f"This is your user name : {username}")
 
-#for loop 
-a=int(input("enter value of A : "))
-b=int(input("enter value of B : "))
-c=int(input("enter value of C : "))
-for x in range(a,b,c):
-    print(x)
+# #for loop 
+# a=int(input("enter value of A : "))
+# b=int(input("enter value of B : "))
+# c=int(input("enter value of C : "))
+# for x in range(a,b,c):
+#     print(x)
    
+
+# #exercise - 8 (stop watch program)
+# import time
+# for x in range(1,11):
+#     print(x)
+#     time.sleep(1)
+# print("Time up")
+
+# # continue and break
+# for x in range(1,11):
+#     if x==6:
+#         continue
+#     elif x==9:
+#         break
+#     else:
+#         print(x)
+#     time.sleep(1) 
+# print("Time up")
+
+# import time
+# timer = int(input("Enter the time : "))
+# for x in reversed(range(timer)):
+#     seconds=(x%60)
+#     mins=int(x/60)%60
+#     hours=int(x/3600)
+#     print(f"{hours}:{mins}:{seconds}sec")
+#     time.sleep(1)
+# print("Times up")
+
+# #nested loops
+
+# for x in range(3):
+#     print(x, end=" ")
+#     for y in range(56,61):
+#         print(y,end=" ")
+#     print()
+
+#collections - single variable used to store multiple values (List, Tuple, set, dictionary)
+froots=["apple", "banana", "chickoo", "darwin"]
+check=("energy" in froots)
+while check==False:
+    print("No energy in froots")
+    froot=(input("add energy by typing : "))
+    froots.append(froot)
+    check=("energy" in froots)
+    if check==True:
+        break
     
+print(f"froots = {froots}")
+
