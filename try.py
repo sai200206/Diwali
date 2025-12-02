@@ -1,0 +1,5 @@
+a= int(input("enter the numbers"))
+b= input('any alphabet')
+c= int(input("enter the numbers"))
+d= (a,b,c)
+print(d)
