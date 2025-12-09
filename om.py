@@ -161,16 +161,68 @@
 #         print(y,end=" ")
 #     print()
 
-#collections - single variable used to store multiple values (List, Tuple, set, dictionary)
-froots=["apple", "banana", "chickoo", "darwin"]
-check=("energy" in froots)
-while check==False:
-    print("No energy in froots")
-    froot=(input("add energy by typing : "))
-    froots.append(froot)
-    check=("energy" in froots)
-    if check==True:
-        break
+# #collections - single variable used to store multiple values (List, Tuple, set, dictionary)
+# froots=["apple", "banana", "chickoo", "darwin"]
+# check=("energy" in froots)
+# while check==False:
+#     print("No energy in froots")
+#     froot=(input("add energy by typing : "))
+#     froots.append(froot)
+#     check=("energy" in froots)
+#     if check==True:
+#         break
     
-print(f"froots = {froots}")
+# print(f"froots = {froots}")
+
+
+# #exercise - 9 (shopping cart program)
+# basket=[]
+# bill=[]
+
+# while True:
+#     items=input("What do you want? - ")
+#     if items.lower()=="q":
+#         break
+#     cost=float(input("How much did it cost? - "))
+#     basket.append(items)
+#     bill.append(cost)
+
+# print("----- Bill Recipt -----")  
+# for i ,(prod,money) in enumerate (zip(basket,bill)):
+#     print(f"{i}. {prod} --$ {money}")
+    
+# print("----- Grand Total -----")
+# print("Total = $ ",sum(bill))
+
+
+#2D Collections 
+
+# a=[1,2,3]
+# b=["Apple", "Banana", "Carrot"]
+# c=[1.5,"decimal",4.5,"dec"]
+# twodim=[a,b,c]
+# print(twodim)
+
+## exercise - 10 (keypad)
+# firstrow=[0,1,2]
+# secondrow=[3,4,5]
+# thirdrow=[6,7,8]
+# fourth_row=["*",9,"#"]
+# keypad=[firstrow,secondrow,thirdrow,fourth_row]
+
+# for i in keypad:
+#     print(i)
+
+#quiz program
+questions = ["what is the capital city of India?", "what is the capital city of USA?", "what is the capital city of England?"]
+options =["A","B","C", "D"]
+Answers =["Delhi", "WashingtonDC", "London"]
+
+for q in questions:
+    print(q)
+    for o in options:
+        print(o,end=" ")
+        print()
+    
+
 
